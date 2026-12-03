@@ -12,7 +12,8 @@ The review itself (22 words, 124 characters):
 
 The joke: the human's ergonomic upgrade is, from the cat's point of view,
 only a taller shelf for knocking things off — and the human stands by,
-watches the whole performance, and files it under productivity.
+watches the whole performance, and files it under productivity. The cat
+does not ask for a refund. It asks for laps, and gets paperwork instead.
 """
 
 import os
